@@ -23,3 +23,8 @@ Print on the console the total price, formatted to the second decimal place as s
 **"{price} lv."**
 ## Examples
 Input|Output|Comments
+-----|------|--------
+Watermelon<br>big<br>4|487.90 lv.|The price of a large package of watermelon gels is 5 * 28.70 = BGN 143.50<br>The price of 4 sets: BGN 574<br>400 <= 574 <= 1000 -> the customer receives a 15% discount<br>15% of 574 = BGN 86.1 discount<br>Final price: 574 - 86.1 = BGN 487.9
+Pineapple<br>small<br>1|84.20 lv.|
+Raspberry<br>small<br>50|1000.00 lv.|
+Mango<br>big<br>8|666.40 lv.|
