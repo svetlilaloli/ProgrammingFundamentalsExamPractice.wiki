@@ -23,7 +23,7 @@ Print on the console the value of the order, in the following format:
 
 **"{Total value of the order} BGN"**
 
-Format the result to the **second** digit after the decimal point.
+Format the result to the **second** decimal place.
 ## Examples
 Input|Output|Comments
 -----|------|--------
