@@ -14,7 +14,7 @@ The company also offers **delivery** for 60 BGN.
 If the order exceeds **99 pieces** - on the final price an **additional 4% discount** is charged (after the delivery charge, if any).
 When ordering **less than 10 pcs. "Invalid order"** to be written on the console.
 ## Input
-There will be tree lines of input:
+There will be three lines of input:
 1. The number of joinery - an **integer** in the range [0..1000];
 2. Type of joinery - **text** "90X130" or "100X150" or "130X180" or "200X300";
 3. Delivery method - **text** "With delivery" or "Without delivery"
