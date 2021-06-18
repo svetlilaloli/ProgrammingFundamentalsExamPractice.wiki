@@ -17,3 +17,9 @@ There will be three lines of input:
 1. Fruit - **text** - "Watermelon", "Mango", "Pineapple" or "Raspberry"
 2. Set size - **text** "small" or "big"
 3. Number of sets - **integer** in the range [1 … 10000]
+## Output
+Print on the console the total price, formatted to the second decimal place as shown: 
+
+**"{price} lv."**
+## Examples
+Input|Output|Comments
