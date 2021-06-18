@@ -25,4 +25,6 @@ Format to the second decimal place.
 ## Examples
 Input|Output|Comments
 -----|------|--------
-50<br>m<br>23<br>Gym|
+50<br>m<br>23<br>Gym|You purchased a 1 month pass for Gym.|The customer is a man who wants to buy a Gym card, which costs $42 and he has $50.<br>He is 23 years old and does not get a discount.<br>$42 <= $50 so he has enough money to buy a card.
+20<br>f<br>15<br>Yoga|You don't have enough money! You need $13.60 more.|
+10<br>m<br>50<br>Pilates|You don't have enough money! You need $29.00 more.|
